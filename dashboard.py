@@ -470,7 +470,7 @@ elif latest_migration_duration is None:
     st.info("Run a successful migration to record its duration and calculate migration overhead.")
 else:
     
-     expected_hours = st.number_input(
+    expected_hours = st.number_input(
         "Expected operating period after migration (hours)",
         min_value=0.1,
         value=24.0,

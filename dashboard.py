@@ -440,19 +440,6 @@ if st.button("Run Local Migration", type="primary"):
 st.divider()
 
 
-# ── MIGRATION LOG ─────────────────────────────────────────
-
-st.subheader("Migration Log")
-
-history = get_history()
-
-if history:
-    for line in history:
-        st.code(line)
-else:
-    st.info("No migrations recorded yet.")
-
-
 # ── MIGRATION COST-EFFECTIVENESS ──────────────────────────
 
 st.divider()
